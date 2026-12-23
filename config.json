@@ -1,0 +1,29 @@
+{
+  "markets": {
+    "ANT":  {"name": "Anthropic",         "group": "Stocks"},
+    "NVDA": {"name": "NVIDIA",            "group": "Stocks"},
+    "SPCX": {"name": "SpaceX",            "group": "Stocks"},
+    "TSLA": {"name": "Tesla",             "group": "Stocks"},
+    "MU":   {"name": "Micron",            "group": "Stocks"},
+    "GLD":  {"name": "Gold (GLD)",        "group": "Metals"},
+    "SLV":  {"name": "Silver (SLV)",      "group": "Metals"},
+    "CPER": {"name": "Copper (CPER)",     "group": "Metals"},
+    "USO":  {"name": "WTI oil (USO)",     "group": "Energy"},
+    "BNO":  {"name": "Brent oil (BNO)",   "group": "Energy"},
+    "UNG":  {"name": "Natural gas (UNG)", "group": "Energy"}
+  },
+  "benchmark": "SPY",
+  "capital": 10000,
+  "strategy": {
+    "entry": [20, 50, 100],
+    "exit": [20, 30, 50],
+    "min_history": 15,
+    "risk_per_asset": 0.20,
+    "max_weight": 1.0,
+    "max_leverage": 1.0,
+    "rebalance": 0.05,
+    "cost": 0.0005,
+    "borrow": 0.055,
+    "max_drawdown": 0.35
+  }
+}
